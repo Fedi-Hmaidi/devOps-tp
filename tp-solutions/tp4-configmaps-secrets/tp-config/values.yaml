@@ -1,0 +1,7 @@
+app:
+  name: myapp
+  env: dev
+
+secret:
+  username: admin
+  password: classroom-demo-only

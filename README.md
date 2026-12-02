@@ -1,7 +1,4 @@
 # devOps-tp
 
-Solutions and execution evidence for the five DevOps TPs are included in
-[tp-solutions-submission.zip](./tp-solutions-submission.zip).
-
-The expanded project files and per-TP screenshots are also available in
-[tp-solutions/](./tp-solutions/).
+Runnable solutions and screenshots for all five DevOps TPs are in
+[tp-solutions/](./tp-solutions/). Start with its [README](./tp-solutions/README.md).
